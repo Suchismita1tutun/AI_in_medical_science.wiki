@@ -7,7 +7,7 @@
 > This page is dedicated as the home page for the AI_in_medical_science.
 
 ***
-## How to submit ideas ?
+## How to your submit ideas ?
 You can create new Page under the sub-page Idea Submissions and fill up the required idea submission template.Once you have created  a page for your idea please share the link in the slack channel #sg_ AI_in_medical_science
 
 ## List of Ideas 
