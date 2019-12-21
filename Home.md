@@ -8,7 +8,11 @@
 
 ***
 ## How to your submit ideas ?
-You can create new Page under the page tab in right sidebar.Please find the [Idea Submissions Template](https://github.com/Suchismita1tutun/AI_in_medical_science/wiki/Idea-Submission-Template) under page tab. Click on edit tab and copy the content of it for your idea.Now you create a new page for your idea with the content of Idea Submission tempalte and fill up the required idea submission template. Once you have created  a page for your idea please share the link in the slack channel #sg_ AI_in_medical_science
+You can create new Page under the Pages tab in right sidebar.Please Follow the steps below:
+* Please find the [Idea Submissions Template](https://github.com/Suchismita1tutun/AI_in_medical_science/wiki/Idea-Submission-Template) under page tab.
+* Click on edit tab and copy the content of it.
+* Now you create a new page for your idea with the content of Idea Submission tempalte and fill up the required idea submission template. 
+* Once you have created  a page for your idea please share the link in the slack channel #sg_ AI_in_medical_science
 
 ## List of Ideas 
 * No IDEA submitted yet 
