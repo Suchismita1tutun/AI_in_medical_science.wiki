@@ -1,9 +1,9 @@
-#  AI_in_medical_science HOME
+#  AI_in_medical_science HOME 
 
->  **## Welcome to AI_in_medical_science space!** 
+>  ## Welcome to AI_in_medical_science space!😃  #
 ***
 
-> Purpose of this study group "AI_in_medical_science" is exploring and solving problems in medical science using AI. We encourage you to submit your ideas to solve problem in medical science domain using computer vission so that we can discuss and start working on it together.
+> ℹ️  Purpose of this study group "AI_in_medical_science" is exploring and solving problems in medical science using AI. We encourage you to submit your ideas to solve problem in medical science domain using computer vission so that we can discuss and start working on it together.
 > This page is dedicated as the home page for the AI_in_medical_science.
 
 ***
