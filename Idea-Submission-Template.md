@@ -1,5 +1,5 @@
 ## Owner  
-> < Mention the <Team name> (if any) and the name of the individuals> 
+> < Mention the [Team name] (if any) and the name of the individuals> 
 ***
 ## Overview of the Idea
 > Idea Summary in few lines 
