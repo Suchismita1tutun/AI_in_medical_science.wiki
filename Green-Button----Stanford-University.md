@@ -19,7 +19,9 @@
 
 ***
 ## Brief History
->< This section is optional > 
+>> Green Button concept was a real-life, real-time data search conducted by Jennifer Frankovich, MD, now a clinical assistant professor of pediatric rheumatology at Stanford. A 13-year-old girl with lupus had been admitted to Lucile Packard Children’s Hospital Stanford with severe kidney and pancreatic inflammation. She was considered at risk for blood clots. While anticoagulants could counteract clotting, they would also increase her risk of bleeding from some procedures likely to be used during her hospital stay. There were no clear clinical-trial-based guidelines on whether to give the girl anticoagulants, and different clinicians had different thoughts about what was advisable.
+
+> But owing to a research project she was involved in, Frankovich had access to a Stanford database containing the EMRs of pediatric lupus patients admitted between 2004 and 2009. So she was able to perform an on-the-spot analysis of the outcomes of 98 kids who’d been in situations similar to the one confronting her patient. Within four hours, it was clear to Frankovich that kidney and pancreatic complications put kids with lupus at much higher risk of clotting. Frankovich and her teammates decided to give the girl anticoagulants right away
 ***
 
 ## Stumbling blocks
