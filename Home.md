@@ -7,6 +7,9 @@
 > This page is dedicated as the home page for the AI_in_medical_science.
 
 ***
+
+## Literature Review:
+
 ## How to submit your ideas ?
 You can create new Page under the Pages tab in right sidebar.Please Follow the steps below:
 * Please find the [Idea Submissions Template](https://github.com/Suchismita1tutun/AI_in_medical_science/wiki/Idea-Submission-Template) under Pages tab.
