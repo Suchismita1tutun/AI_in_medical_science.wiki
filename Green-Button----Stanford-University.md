@@ -31,4 +31,4 @@ Green Button concept was a real-life, real-time data search conducted by Jennife
 *   Sharing data across institutions was a huge problem as that can put any organisation at risk of leaks, and compromised patient privacy can mean big financial and public-relations pitfalls.
 ***
 ## Relevant Links
-> < Related readings > 
+> * https://med.stanford.edu/news/all-news/2015/10/the-promise-of-personalizing-medical-practice-guidelines-in-real-time.html
