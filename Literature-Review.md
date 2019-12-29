@@ -1,0 +1,11 @@
+## Owner  
+> < Mention the name of the inventor(organisation only) > 
+***
+## Overview of the Idea
+> Idea Summary in few lines 
+***
+## What is the problem they are trying to solve?
+><What challenge or opportunity do you see the invention aims to provide solution? Big picture overview of the problem the idea is supposed to address> 
+***
+## Stumbling blocks?
+> < What are the challenges they faced while establishing the significance of their idea?> 
