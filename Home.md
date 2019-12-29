@@ -13,7 +13,7 @@ You can create new Page under the Pages tab in right sidebar.Please Follow the s
 * Please find the Literature Review Template](https://github.com/Suchismita1tutun/AI_in_medical_science/wiki/Literature-Review) under Pages tab.
 * Click on edit tab and copy the content of it.
 * Now you create a new page for your idea with the copied content of Literature review template and fill up details. 
-* Please follow the nomenclature of the newly created page as <Invention - Inventor> and share the link in the slack channel #sg_ AI_in_medical_science
+* Please follow the nomenclature of the newly created page as <Invention by Inventor> and share the link in the slack channel #sg_ AI_in_medical_science
 
 ## List of Review
 ***
